@@ -1,0 +1,21 @@
+{
+ "corpus": "id/east-java/lamongan-regency/acts",
+ "path": "indonesia/east-java/lamongan-regency/acts",
+ "acts": 19,
+ "future_branch": "future",
+ "publisher": "JDIH Kabupaten Lamongan (Bagian Hukum Sekretariat Daerah Kabupaten Lamongan)",
+ "name": "Lamongan Regency (Indonesia)",
+ "code": "ID-JI-LAMONGAN",
+ "language": "id",
+ "coverage": "19 acts, 19 dated versions from 2015-03-10 to 2026-04-23; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2015-03-10",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: JDIH Kabupaten Lamongan (Bagian Hukum Sekretariat Daerah Kabupaten Lamongan).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
+ }
+}
