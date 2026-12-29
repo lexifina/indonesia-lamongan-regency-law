@@ -15,7 +15,7 @@
  "record_note": "Publisher: JDIH Kabupaten Lamongan (Bagian Hukum Sekretariat Daerah Kabupaten Lamongan).",
  "in_force_trailer": "In-force",
  "citation": {
-  "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+  "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
   "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
  }
 }
